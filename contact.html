@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا | نادي الزمالك</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- الهيدر (يفضل أن يكون ثابتاً في كل الصفحات) -->
+    <header>
+        <div class="logo">
+            <img src="/Images/zamalek_logo.png" alt="Zamalek Logo" width="50">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="history.html">تاريخ النادي</a></li>
+                <li><a href="team.html">الفريق الأول</a></li>
+                <li><a href="contact.html" class="active">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <h2 class="section-title">تواصل مع القلعة البيضاء</h2>
+        
+        <div class="contact-container">
+            <!-- الجزء الأول: معلومات التواصل -->
+            <div class="contact-info">
+                <h3>معلومات الاتصال الرسمي</h3>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>جامعة الدول العربية، ميت عقبة، الجيزة، مصر</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <p>02-3344XXXX (الخط الساخن)</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>info@zamaleksc.com</p>
+                </div>
+                
+                <!-- خريطة توضيحية بسيطة (Placeholder) -->
+                <div class="map-placeholder">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <p>خريطة مقر النادي</p>
+                </div>
+            </div>
+
+            <!-- الجزء الثاني: نموذج المراسلة -->
+            <div class="contact-form-box">
+                <form id="contactForm">
+                    <div class="input-group">
+                        <label>الاسم بالكامل</label>
+                        <input type="text" id="userName" required>
+                    </div>
+                    <div class="input-group">
+                        <label>البريد الإلكتروني</label>
+                        <input type="email" id="userEmail" required>
+                    </div>
+                    <div class="input-group">
+                        <label>موضوع الرسالة</label>
+                        <select id="subject">
+                            <option>استفسار عام</option>
+                            <option>عضوية النادي</option>
+                            <option>شكاوى واقتراحات</option>
+                            <option>الإدارة الإعلامية</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label>رسالتك</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="/JS/script.js"></script>
+</body>
+</html>

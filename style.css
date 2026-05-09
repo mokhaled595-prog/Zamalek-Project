@@ -1,0 +1,581 @@
+/* 1. المتغيرات العامة للهوية البصرية */
+:root {
+    --zamalek-white: #ffffff;
+    --zamalek-red: #ff0000;
+    --zamalek-dark-red: #cc0000;
+    --text-dark: #333333;
+    --gray-bg: #f4f4f4;
+}
+
+/* 2. تنسيقات عامة لكل الصفحات */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: var(--zamalek-white);
+    direction: rtl; /* لدعم اللغة العربية */
+}
+
+/* 3. الهيدر والقائمة (ثابت في كل الصفحات) */
+header {
+    background: var(--zamalek-white);
+    border-bottom: 4px solid var(--zamalek-red);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li { margin-right: 20px; }
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover { color: var(--zamalek-red); }
+
+/* 4. تنسيق صفحة تسجيل الدخول (Login) */
+.login-page-body {
+    background: linear-gradient(135deg, var(--zamalek-white) 50%, var(--zamalek-red) 50%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* 5. تنسيقات صفحات (تاريخ النادي والفريق والوايت نايتس) */
+.section-title {
+    text-align: center;
+    color: var(--zamalek-red);
+    margin: 2rem 0;
+    font-size: 2.5rem;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 2rem 5%;
+}
+
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card:hover { transform: translateY(-10px); }
+
+/* 6. الفوتر */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+}
+
+
+
+
+/* تنسيق قسم Hero */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('/Images/HomePage/zamalek_stadium.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+
+.btn-primary {
+    background: var(--zamalek-red);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
+    display: inline-block;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* بار الإحصائيات */
+.stats-bar {
+    background: var(--zamalek-red);
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 0;
+    color: white;
+}
+
+.stat-item { text-align: center; font-size: 1.5rem; font-weight: bold; }
+.stat-item i { display: block; font-size: 2.5rem; margin-bottom: 10px; }
+
+.card-content { padding: 15px; }
+.read-more { color: var(--zamalek-red); text-decoration: none; font-weight: bold; }
+
+
+
+/* تنسيقات صفحة اللوجن */
+.login-body {
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.login-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    border-top: 5px solid #ff0000; /* الخط الأحمر */
+    text-align: center;
+}
+
+.form-logo {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.login-header h2 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.login-header p {
+    color: #777;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ff0000;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 45px 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #ff0000;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background: #ff0000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background: #cc0000;
+}
+
+.form-footer {
+    margin-top: 20px;
+}
+
+.form-footer a {
+    color: #777;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.form-footer hr {
+    margin: 15px 0;
+    border: 0;
+    border-top: 1px solid #eee;
+}
+
+.register-link {
+    color: #ff0000 !important;
+    font-weight: bold;
+}
+
+
+/* تنسيقات صفحة التواصل */
+.contact-section {
+    padding: 50px 5%;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border-right: 5px solid #ff0000;
+}
+
+.contact-info h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.info-item i {
+    color: #ff0000;
+    font-size: 1.2rem;
+    margin-left: 15px;
+}
+
+.map-placeholder {
+    margin-top: 20px;
+    height: 150px;
+    background: #eee;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    color: #777;
+}
+
+.contact-form-box {
+    flex: 2;
+    min-width: 350px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contact-form-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.contact-form-box select, 
+.contact-form-box textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+
+/* تنسيقات صفحة الفريق */
+.team-section {
+    padding: 40px 5%;
+    background-color: #f9f9f9;
+}
+
+.sub-title {
+    text-align: center;
+    margin: 30px 0;
+    color: #333;
+    border-bottom: 2px solid #ff0000;
+    display: inline-block;
+    width: auto;
+    padding-bottom: 5px;
+}
+
+.coach-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.players-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.player-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-bottom: 5px solid #ff0000; /* لمسة الزمالك */
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.player-card:hover {
+    transform: translateY(-10px);
+}
+
+.player-img {
+    position: relative;
+    background: #eee;
+    height: 250px;
+}
+
+.player-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.player-number {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #ff0000;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.player-info {
+    padding: 15px;
+}
+
+.player-info h4 {
+    margin: 0;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+.player-info p {
+    color: #777;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+/* تمييز كارت المدير الفني */
+.coach {
+    width: 280px;
+}
+
+/* تنسيق صفحة الجمهور */
+.ultras-container {
+    padding: 40px 10%;
+    background-color: #1a1a1a; /* خلفية داكنة لتناسب جو الالتراس */
+    color: white;
+}
+
+.sub-title {
+    color: #ff0000;
+    margin: 30px 0;
+    font-size: 1.8rem;
+    border-right: 5px solid #ff0000;
+    padding-right: 15px;
+}
+
+/* تنسيق الفيديوهات */
+.videos-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.video-item {
+    flex: 1;
+    min-width: 300px;
+    background: #333;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.video-item video {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* تنسيق الصور الأربعة */
+.photos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.photo-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    height: 250px;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.photo-card:hover img {
+    transform: scale(1.2);
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    background: rgba(255, 0, 0, 0.7);
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    transform: translateY(100%);
+    transition: 0.3s;
+}
+
+.photo-card:hover .overlay {
+    transform: translateY(0);
+}
+
+
+/* تنسيق مقدمة التاريخ */
+.history-intro {
+    padding: 60px 10%;
+    background: #fff;
+    text-align: center;
+}
+
+.intro-box {
+    background: #fdfdfd;
+    padding: 40px;
+    border: 2px solid #ff0000;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.intro-box h2 {
+    color: #ff0000;
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+}
+
+.intro-box p {
+    line-height: 1.8;
+    color: #555;
+    font-size: 1.1rem;
+}
+
+/* تنسيق شبكة الأساطير */
+.legends-section {
+    padding: 40px 5%;
+    background-color: #f4f4f4;
+}
+
+.legends-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.legend-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    border-top: 4px solid #ff0000;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.legend-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.legend-card img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover; /* لضمان عدم تشوه الصور */
+}
+
+.legend-info {
+    padding: 15px;
+}
+
+.legend-info h4 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.legend-info p {
+    color: #ff0000;
+    font-weight: bold;
+    font-size: 0.9rem;
+}

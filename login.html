@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل دخول المشجعين | نادي الزمالك</title>
+    <!-- ربط الملف الموحد اللي جربناه -->
+    <link rel="stylesheet" href="/CSS/style.css">
+    <!-- أيقونات FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="login-body">
+
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <img src="/Images/zamalek_logo.png" alt="Zamalek Logo" class="form-logo">
+                <h2>بوابة المشجعين</h2>
+                <p>سجل دخولك لمتابعة ناديك المفضل</p>
+            </div>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" id="password" placeholder="كلمة المرور" required>
+                </div>
+
+                <button type="submit" class="btn-submit">دخول</button>
+                
+                <div class="form-footer">
+                    <a href="#">نسيت كلمة المرور؟</a>
+                    <hr>
+                    <p>ليس لديك حساب؟ <a href="#" class="register-link">إنشاء حساب جديد</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ربط ملف الجافاسكريبت الموحد -->
+    <script src="/JS/script.js"></script>
+</body>
+</html>

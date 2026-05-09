@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نادي الزمالك | الموقع الرسمي</title>
+    <!-- ربط ملف التنسيق الموحد -->
+    <link rel="stylesheet" href="CSS\style.css">
+    <!-- استدعاء مكتبة FontAwesome للأيقونات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 1. الهيدر (Navigation) -->
+    <header>
+        <div class="logo">
+            <img src="/Images/zamalek_logo.png" alt="شعار الزمالك" width="60">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="history.html">تاريخ النادي</a></li>
+                <li><a href="team.html">الفريق الأول</a></li>
+                <li><a href="ultras.html">الوايت نايتس</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="login.html" class="btn-login-nav">تسجيل دخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. قسم البطولة (Hero Section) -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>نادي الزمالك للألعاب الرياضية</h1>
+            <p>مدرسة الفن والهندسة .. قلعة البطولات البيضاء</p>
+            <div class="hero-btns">
+                <a href="history.html" class="btn-primary">اكتشف التاريخ</a>
+                <a href="#latest-news" class="btn-secondary">آخر الأخبار</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. قسم الأخبار السريعة (Latest News) -->
+    <section id="latest-news" class="news-section">
+        <h2 class="section-title">آخر الأخبار</h2>
+        <div class="grid-container">
+            <!-- خبر 1 -->
+            <article class="card">
+                <img src="/Images/HomePage/news1.jpg" alt="خبر 1">
+                <div class="card-content">
+                    <h3>استعدادات الفريق لمباراة القمة</h3>
+                    <p>واصل الفريق الأول تدريباته القوية استعداداً للمواجهات القادمة في الدوري...</p>
+                    <a href="#" class="read-more">اقرأ المزيد</a>
+                </div>
+            </article>
+
+            <!-- خبر 2 -->
+            <article class="card">
+                <img src="/Images/HomePage/news2.jfif" alt="خبر 2">
+                <div class="card-content">
+                    <h3>تطوير منشآت النادي بميت عقبة</h3>
+                    <p>مجلس الإدارة يعلن عن خطة جديدة لتطوير الملاعب والصالات الرياضية...</p>
+                    <a href="#" class="read-more">اقرأ المزيد</a>
+                </div>
+            </article>
+
+            <!-- خبر 3 -->
+            <article class="card">
+                <img src="/Images/HomePage/news3.jpg" alt="خبر 3">
+                <div class="card-content">
+                    <h3>فوز فريق كرة اليد بالبطولة</h3>
+                    <p>كوماندوز اليد يواصلون السيطرة على الألقاب المحلية والقارية ببراعة...</p>
+                    <a href="#" class="read-more">اقرأ المزيد</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- 4. قسم الإحصائيات السريع -->
+    <section class="stats-bar">
+        <div class="stat-item">
+            <i class="fas fa-trophy"></i>
+            <span>+100 بطولة</span>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-users"></i>
+            <span>ملايين العشاق</span>
+        </div>
+        <div class="stat-item">
+            <i class="fas fa-calendar-alt"></i>
+            <span>منذ 1911</span>
+        </div>
+    </section>
+
+    <section class="stats-bar">
+    <div class="stat-item">
+        <i class="fas fa-trophy"></i>
+        <span>0</span> <!-- الـ JS هيغير الصفر ده لـ 100 -->
+    </div>
+</section>
+
+    <!-- 5. الفوتر (Footer) -->
+    <footer>
+        <div class="footer-content">
+            <p>جميع الحقوق محفوظة &copy; Mohamed Khaled 2026</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ربط ملف البرمجة الموحد -->
+    <script src="/JS/script.js"></script>
+</body>
+</html>
